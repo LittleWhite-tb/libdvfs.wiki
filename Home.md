@@ -26,4 +26,4 @@ Moreover, there is two additional tests, that you can compile with :
 
 # Documentation
 
-The complete documentation is available [here](http://wiki.libdvfs.googlecode.com/git/index.html).
+The complete documentation is available [here](http://littlewhite-tb.github.io/libdvfs/index.html).
