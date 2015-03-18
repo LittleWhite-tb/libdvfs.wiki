@@ -4,7 +4,7 @@ LibDVFS is intended to provide simple functions and structures to manipulate the
 
 # Getting libdvfs
 
-You can download the library following this  [link](http://wiki.libdvfs.googlecode.com/git/Downloads/libdvfs_v2_0_0.tar.bz2).
+You can download the library following this  [link](http://littlewhite-tb.github.io/libdvfs/releases/libdvfs_v2_0_0.tar.bz2).
 
 You just have to unzip it with :
 `tar -xvf libdvfs_v2_0_0.tar.bz2`
